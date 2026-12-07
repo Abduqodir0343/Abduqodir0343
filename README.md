@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Abduqodir
 
-<!--
-**Abduqodir0343/Abduqodir0343** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network & System Administrator based in Tashkent, Uzbekistan.
+I build and troubleshoot Cisco/Huawei networks and manage Linux servers.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Networking:** OSPF, Static routing, VLAN, STP, EtherChannel, ACL, NAT, DHCP, VLSM
+- **Platforms:** Cisco IOS (Catalyst 2960X, Cisco 2800), Huawei eNSP, Packet Tracer
+- **Linux:** Ubuntu Server, Fedora, systemd, KVM, Bash scripting
+
+## Contact
+
+- Email: abduqodiru0343@gmail.com
+- LinkedIn: www.linkedin.com/in/abduqodir-usmonov-9b93872b3
